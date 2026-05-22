@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitTrack — Progress</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">Fit<span>Track</span></a>
+    <label for="nav-toggle" class="nav-toggle-label"><span></span><span></span><span></span></label>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <div class="nav-dropdown">
+        <a href="workouts.html">Workouts ▾</a>
+        <div class="nav-dropdown-menu">
+          <a href="workouts.html#cardio">Cardio</a>
+          <a href="workouts.html#strength">Strength</a>
+          <a href="workouts.html#flexibility">Flexibility</a>
+        </div>
+      </div>
+      <a href="nutrition.html">Nutrition</a>
+      <a href="progress.html" class="active">Progress</a>
+      <a href="tips.html">Tips</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page-banner">
+  <h1>📊 Progress</h1>
+  <p>Weekly activity log, goals tracker and monthly stats — all in one place.</p>
+</div>
+
+<!-- WEEKLY STATS CARDS -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">This Week's Stats</h2>
+    <p class="section-sub">Week of April 21 – 27, 2026.</p>
+    <div class="cards-flex">
+      <article class="card delay-1" style="--card-accent:#e05c3a;">
+        <div class="card-icon">🏃</div>
+        <span class="card-label">Workouts Done</span>
+        <span class="card-value">4 <small>/ 5</small></span>
+        <span class="card-note">80% of weekly goal</span>
+      </article>
+      <article class="card delay-2" style="--card-accent:#1ea87c;">
+        <div class="card-icon">👣</div>
+        <span class="card-label">Total Steps</span>
+        <span class="card-value">43,242</span>
+        <span class="card-note">Avg 8,648 / day</span>
+      </article>
+      <article class="card delay-3" style="--card-accent:#3a7fd4;">
+        <div class="card-icon">🔥</div>
+        <span class="card-label">Calories Burned</span>
+        <span class="card-value">2,032</span>
+        <span class="card-note">Active calories only</span>
+      </article>
+      <article class="card delay-4" style="--card-accent:#7c5ce0;">
+        <div class="card-icon">⏱️</div>
+        <span class="card-label">Active Time</span>
+        <span class="card-value">212 <small>min</small></span>
+        <span class="card-note">Across 4 sessions</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WEEKLY LOG TABLE -->
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">Weekly Activity Log</h2>
+    <p class="section-sub">Detailed day-by-day breakdown — every session counts.</p>
+    <div class="table-wrap">
+      <table>
+        <colgroup>
+          <col style="width:110px;" />
+          <col />
+          <col style="width:110px;" />
+          <col style="width:120px;" />
+          <col style="width:100px;" />
+          <col style="width:110px;" />
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Workout</th>
+            <th>Steps</th>
+            <th>Calories</th>
+            <th>Duration</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Monday</strong></td>
+            <td>Morning Run — 5.2 km</td>
+            <td>9,200</td>
+            <td>420 kcal</td>
+            <td>42 min</td>
+            <td><span class="badge badge-done">Done</span></td>
+          </tr>
+          <tr>
+            <td><strong>Tuesday</strong></td>
+            <td>Strength Training</td>
+            <td>7,800</td>
+            <td>310 kcal</td>
+            <td>55 min</td>
+            <td><span class="badge badge-done">Done</span></td>
+          </tr>
+          <tr>
+            <td><strong>Wednesday</strong></td>
+            <td>Cycling — 18 km</td>
+            <td>11,400</td>
+            <td>510 kcal</td>
+            <td>68 min</td>
+            <td><span class="badge badge-done">Done</span></td>
+          </tr>
+          <tr>
+            <td><strong>Thursday</strong></td>
+            <td>Rest Day</td>
+            <td>6,500</td>
+            <td>180 kcal</td>
+            <td>—</td>
+            <td><span class="badge badge-rest">Rest</span></td>
+          </tr>
+          <tr class="row-highlight">
+            <td><strong>Friday</strong></td>
+            <td>Yoga + HIIT</td>
+            <td>8,342</td>
+            <td>612 kcal</td>
+            <td>47 min</td>
+            <td><span class="badge badge-active">Today</span></td>
+          </tr>
+          <tr>
+            <td><strong>Saturday</strong></td>
+            <td>Planned: Swimming</td>
+            <td>—</td>
+            <td>—</td>
+            <td>—</td>
+            <td><span class="badge badge-planned">Planned</span></td>
+          </tr>
+          <tr>
+            <td><strong>Sunday</strong></td>
+            <td>Rest Day</td>
+            <td>—</td>
+            <td>—</td>
+            <td>—</td>
+            <td><span class="badge badge-rest">Rest</span></td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="2">Weekly Total</td>
+            <td>43,242</td>
+            <td>2,032 kcal</td>
+            <td>212 min</td>
+            <td></td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- GOALS PROGRESS BARS -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Monthly Goals</h2>
+    <p class="section-sub">April 2026 — track your big-picture targets.</p>
+    <div class="grid-2">
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.75rem;">
+        <h3 style="font-size:1.2rem;margin-bottom:1.5rem;">🎯 Fitness Goals</h3>
+
+        <div class="progress-row">
+          <span class="progress-label">🔥 Calorie Burn</span>
+          <div class="progress-track">
+            <div class="progress-fill" style="--w:71%;background:#e05c3a;"></div>
+          </div>
+          <span class="progress-pct">71%</span>
+        </div>
+
+        <div class="progress-row">
+          <span class="progress-label">👣 Step Count</span>
+          <div class="progress-track">
+            <div class="progress-fill" style="--w:83%;background:#1ea87c;"></div>
+          </div>
+          <span class="progress-pct">83%</span>
+        </div>
+
+        <div class="progress-row">
+          <span class="progress-label">💪 Workouts</span>
+          <div class="progress-track">
+            <div class="progress-fill" style="--w:80%;background:#3a7fd4;"></div>
+          </div>
+          <span class="progress-pct">80%</span>
+        </div>
+
+        <div class="progress-row">
+          <span class="progress-label">⏱️ Active Time</span>
+          <div class="progress-track">
+            <div class="progress-fill" style="--w:78%;background:#7c5ce0;"></div>
+          </div>
+          <span class="progress-pct">78%</span>
+        </div>
+
+        <div class="progress-row">
+          <span class="progress-label">😴 Sleep Avg</span>
+          <div class="progress-track">
+            <div class="progress-fill" style="--w:91%;background:#dfa800;"></div>
+          </div>
+          <span class="progress-pct">91%</span>
+        </div>
+      </div>
+
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.75rem;">
+        <h3 style="font-size:1.2rem;margin-bottom:1.5rem;">📅 Monthly Summary</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Metric</th>
+                <th>Target</th>
+                <th>Achieved</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Workouts</td><td>20</td><td>16</td></tr>
+              <tr><td>Steps</td><td>300,000</td><td>249,000</td></tr>
+              <tr><td>Calories</td><td>18,000</td><td>12,780</td></tr>
+              <tr><td>Active min</td><td>900</td><td>702</td></tr>
+              <tr><td>Sleep (avg)</td><td>8 hrs</td><td>7.3 hrs</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRESS ACCORDION -->
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">📈 Understanding Your Progress</h2>
+    <p class="section-sub">Learn how to read your fitness data and improve over time.</p>
+    <div class="accordion" style="max-width:760px;">
+      <details open>
+        <summary>Why track your workouts?</summary>
+        <div class="accordion-body">
+          Tracking creates <strong>accountability</strong> and gives you data to make smart decisions. Without tracking, it's hard to know if you're improving. With data you can:
+          <ul>
+            <li>See which workouts burn the most calories</li>
+            <li>Identify rest days that help vs hurt performance</li>
+            <li>Celebrate milestones and stay motivated</li>
+            <li>Spot overtraining before it leads to injury</li>
+          </ul>
+        </div>
+      </details>
+      <details>
+        <summary>What is a healthy weekly step count?</summary>
+        <div class="accordion-body">
+          Research shows that <strong>7,000–10,000 steps per day</strong> is associated with significant health benefits including lower risk of heart disease, diabetes and depression. Your weekly average of <strong>8,648 steps/day</strong> puts you in a great range! Tips to increase steps:
+          <ul>
+            <li>Take the stairs instead of the lift</li>
+            <li>Walk during phone calls</li>
+            <li>Set hourly reminders to stand and move</li>
+          </ul>
+        </div>
+      </details>
+      <details>
+        <summary>How do I break through a fitness plateau?</summary>
+        <div class="accordion-body">
+          Plateaus happen when your body adapts to your current routine. To break through:
+          <ul>
+            <li><strong>Change the stimulus</strong> — try a new exercise or sport</li>
+            <li><strong>Progressive overload</strong> — add weight, reps or time</li>
+            <li><strong>Improve recovery</strong> — sleep more, eat better, reduce stress</li>
+            <li><strong>Deload week</strong> — reduce intensity by 40% for one week then push hard again</li>
+          </ul>
+        </div>
+      </details>
+      <details>
+        <summary>How long before I see results?</summary>
+        <div class="accordion-body">
+          Results depend on consistency, diet and the type of goal:
+          <ul>
+            <li><strong>Energy &amp; mood</strong> — improvements in 1–2 weeks</li>
+            <li><strong>Strength gains</strong> — noticeable in 3–4 weeks</li>
+            <li><strong>Body composition</strong> — visible changes in 6–12 weeks</li>
+            <li><strong>Cardiovascular fitness</strong> — significant improvement in 4–8 weeks</li>
+          </ul>
+          <strong>Key:</strong> Trust the process — consistency beats perfection every single time.
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand-col"><span class="footer-brand-name">Fit<span>Track</span></span><p>A responsive fitness tracking website built with HTML5, CSS3, Flexbox, Grid and CSS Animations.</p></div>
+      <div><h5>Pages</h5><ul><li><a href="index.html">Home</a></li><li><a href="workouts.html">Workouts</a></li><li><a href="nutrition.html">Nutrition</a></li><li><a href="progress.html">Progress</a></li><li><a href="tips.html">Tips</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h5>Student</h5><ul><li>Sangay Rai</li><li>ID: 07240080</li><li>BSc Data Science</li><li>Sherubtse College</li></ul></div>
+      <div><h5>Built With</h5><ul><li>HTML5</li><li>CSS3</li><li>Flexbox &amp; Grid</li><li>CSS @keyframes</li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 FitTrack — Sangay Rai | 07240080 | Sherubtse College</p></div>
+  </div>
+</footer>
+</body>
+</html>

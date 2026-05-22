@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitTrack — Contact</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">Fit<span>Track</span></a>
+    <label for="nav-toggle" class="nav-toggle-label"><span></span><span></span><span></span></label>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <div class="nav-dropdown">
+        <a href="workouts.html">Workouts ▾</a>
+        <div class="nav-dropdown-menu">
+          <a href="workouts.html#cardio">Cardio</a>
+          <a href="workouts.html#strength">Strength</a>
+          <a href="workouts.html#flexibility">Flexibility</a>
+        </div>
+      </div>
+      <a href="nutrition.html">Nutrition</a>
+      <a href="progress.html">Progress</a>
+      <a href="tips.html">Tips</a>
+      <a href="contact.html" class="active">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page-banner">
+  <h1>📬 Contact</h1>
+  <p>Log a workout, get in touch or find answers in the FAQ below.</p>
+</div>
+
+<!-- CONTACT INFO + FORM -->
+<section class="section">
+  <div class="container">
+    <div class="grid-2" style="align-items:start;">
+
+      <!-- Contact Info -->
+      <div>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-sub">Questions, feedback or collaboration — reach out anytime.</p>
+
+        <div style="display:flex;flex-direction:column;gap:1.25rem;margin-bottom:2rem;">
+          <div class="card" style="--card-accent:#e05c3a;flex-direction:row;align-items:center;gap:1rem;padding:1.2rem 1.5rem;">
+            <div style="font-size:1.6rem;flex-shrink:0;">🧑‍💻</div>
+            <div>
+              <div style="font-weight:700;color:var(--text);">Sangay Rai</div>
+              <div style="font-size:0.85rem;color:var(--muted);">Student Developer</div>
+            </div>
+          </div>
+          <div class="card" style="--card-accent:#1ea87c;flex-direction:row;align-items:center;gap:1rem;padding:1.2rem 1.5rem;">
+            <div style="font-size:1.6rem;flex-shrink:0;">🎓</div>
+            <div>
+              <div style="font-weight:700;color:var(--text);">Sherubtse College</div>
+              <div style="font-size:0.85rem;color:var(--muted);">BSc Data Science &amp; Data Analytics</div>
+            </div>
+          </div>
+          <div class="card" style="--card-accent:#3a7fd4;flex-direction:row;align-items:center;gap:1rem;padding:1.2rem 1.5rem;">
+            <div style="font-size:1.6rem;flex-shrink:0;">🪪</div>
+            <div>
+              <div style="font-weight:700;color:var(--text);">Student ID: 07240080</div>
+              <div style="font-size:0.85rem;color:var(--muted);">Academic Year 2026</div>
+            </div>
+          </div>
+          <div class="card" style="--card-accent:#7c5ce0;flex-direction:row;align-items:center;gap:1rem;padding:1.2rem 1.5rem;">
+            <div style="font-size:1.6rem;flex-shrink:0;">📚</div>
+            <div>
+              <div style="font-weight:700;color:var(--text);">Hobbies</div>
+              <div style="font-size:0.85rem;color:var(--muted);">Reading books &amp; Playing games</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Log Activity Form -->
+      <div>
+        <h2 class="section-title">Log an Activity</h2>
+        <p class="section-sub">Record your workout session in seconds.</p>
+        <div class="form-wrap">
+          <form action="#" method="post">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="activity-type">Activity Type</label>
+                <select id="activity-type" name="activity-type">
+                  <option>Running</option>
+                  <option>Cycling</option>
+                  <option>Strength Training</option>
+                  <option>Yoga</option>
+                  <option>Swimming</option>
+                  <option>HIIT</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="activity-date">Date</label>
+                <input type="date" id="activity-date" name="date" />
+              </div>
+              <div class="form-group">
+                <label for="duration">Duration (minutes)</label>
+                <input type="number" id="duration" name="duration" placeholder="e.g. 45" min="1" max="300" />
+              </div>
+              <div class="form-group">
+                <label for="calories">Calories Burned</label>
+                <input type="number" id="calories" name="calories" placeholder="e.g. 350" min="0" />
+              </div>
+              <div class="form-group">
+                <label for="distance">Distance (km) — optional</label>
+                <input type="number" id="distance" name="distance" placeholder="e.g. 5.2" step="0.1" min="0" />
+              </div>
+              <div class="form-group">
+                <label for="intensity">Intensity Level</label>
+                <select id="intensity" name="intensity">
+                  <option>Low</option>
+                  <option selected>Medium</option>
+                  <option>High</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group form-full">
+              <label for="notes">Notes</label>
+              <textarea id="notes" name="notes" rows="3" placeholder="How did it feel? Any personal bests?"></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary anim-bounce">Save Activity</button>
+              <button type="reset" class="btn btn-ghost">Clear Form</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEND MESSAGE FORM -->
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">📩 Send a Message</h2>
+    <p class="section-sub">Have feedback or questions about FitTrack? Drop a message below.</p>
+    <div class="form-wrap">
+      <form action="#" method="post">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option>General Feedback</option>
+              <option>Bug Report</option>
+              <option>Feature Request</option>
+              <option>Collaboration</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="rating">Rating</label>
+            <select id="rating" name="rating">
+              <option>⭐⭐⭐⭐⭐ Excellent</option>
+              <option>⭐⭐⭐⭐ Good</option>
+              <option>⭐⭐⭐ Average</option>
+              <option>⭐⭐ Needs Work</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group form-full">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary anim-bounce">Send Message</button>
+          <button type="reset" class="btn btn-ghost">Clear</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ ACCORDION -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">❓ Frequently Asked Questions</h2>
+    <p class="section-sub">Common questions about FitTrack — answered.</p>
+    <div class="accordion" style="max-width:760px;">
+      <details open>
+        <summary>What is FitTrack and who is it for?</summary>
+        <div class="accordion-body">
+          FitTrack is a <strong>responsive fitness tracking website</strong> built as a college web development assignment by Sangay Rai (ID: 07240080) at Sherubtse College. It is designed for anyone who wants to track their workouts, nutrition and progress in one clean, easy-to-use interface.
+        </div>
+      </details>
+      <details>
+        <summary>Does FitTrack use JavaScript?</summary>
+        <div class="accordion-body">
+          No! FitTrack is built using <strong>pure HTML5 and CSS3 only</strong> — no JavaScript was used anywhere. Interactive features like the accordion, mobile navbar and slider are all achieved using clever CSS techniques:
+          <ul>
+            <li>Accordion — using HTML <code>&lt;details&gt;</code> and <code>&lt;summary&gt;</code> tags</li>
+            <li>Mobile navbar — using the CSS checkbox trick</li>
+            <li>Slider — using CSS radio button inputs</li>
+          </ul>
+        </div>
+      </details>
+      <details>
+        <summary>What lessons are covered in this project?</summary>
+        <div class="accordion-body">
+          This project covers all 8 lessons taught in class:
+          <ul>
+            <li>Introduction to HTML5 — semantic tags throughout</li>
+            <li>Introduction to CSS3 — variables, transitions, pseudo-classes</li>
+            <li>Tables and Columns — weekly log and nutrition tables</li>
+            <li>Advanced CSS — hover effects, gradients, backdrop-filter</li>
+            <li>Layout and Responsive Design — media queries for all screen sizes</li>
+            <li>Card Design and Flexbox — metric and workout cards</li>
+            <li>Grid Layout — workout grid, footer grid, form grid</li>
+            <li>Bootstrap — navbar structure only (minimal usage)</li>
+          </ul>
+          Plus the <strong>self-learned concept: CSS @keyframes animations</strong>.
+        </div>
+      </details>
+      <details>
+        <summary>Is the website mobile friendly?</summary>
+        <div class="accordion-body">
+          Yes! FitTrack is <strong>fully responsive</strong>. It uses three media query breakpoints:
+          <ul>
+            <li><strong>Desktop</strong> — full layout with sidebar and multi-column grids</li>
+            <li><strong>Tablet (max 992px)</strong> — adapted columns and stacked hero</li>
+            <li><strong>Mobile (max 768px)</strong> — single column, hamburger navbar</li>
+            <li><strong>Small mobile (max 480px)</strong> — optimised spacing and font sizes</li>
+          </ul>
+        </div>
+      </details>
+      <details>
+        <summary>What is the self-learned concept?</summary>
+        <div class="accordion-body">
+          The self-learned concept used in FitTrack is <strong>CSS Animations using @keyframes</strong>. This was not taught in class and was learned independently. It is used for:
+          <ul>
+            <li>fadeUp — cards and sections animate in on page load</li>
+            <li>pulse — heart rate card has a heartbeat animation</li>
+            <li>float — hero visual gently floats up and down</li>
+            <li>glow — about section profile picture glows</li>
+            <li>fillBar — progress bars animate from 0% to their value</li>
+            <li>bounce — buttons bounce when hovered</li>
+          </ul>
+          See the Tips page for a live demonstration of all animations.
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand-col"><span class="footer-brand-name">Fit<span>Track</span></span><p>A responsive fitness tracking website built with HTML5, CSS3, Flexbox, Grid and CSS Animations.</p></div>
+      <div><h5>Pages</h5><ul><li><a href="index.html">Home</a></li><li><a href="workouts.html">Workouts</a></li><li><a href="nutrition.html">Nutrition</a></li><li><a href="progress.html">Progress</a></li><li><a href="tips.html">Tips</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h5>Student</h5><ul><li>Sangay Rai</li><li>ID: 07240080</li><li>BSc Data Science</li><li>Sherubtse College</li></ul></div>
+      <div><h5>Built With</h5><ul><li>HTML5</li><li>CSS3</li><li>Flexbox &amp; Grid</li><li>CSS @keyframes</li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 FitTrack — Sangay Rai | 07240080 | Sherubtse College</p></div>
+  </div>
+</footer>
+</body>
+</html>

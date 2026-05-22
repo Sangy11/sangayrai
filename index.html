@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitTrack — Home</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <!-- Shared CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ── NAVBAR ── -->
+<nav class="navbar">
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">Fit<span>Track</span></a>
+    <label for="nav-toggle" class="nav-toggle-label">
+      <span></span><span></span><span></span>
+    </label>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <div class="nav-dropdown">
+        <a href="workouts.html">Workouts ▾</a>
+        <div class="nav-dropdown-menu">
+          <a href="workouts.html#cardio">Cardio</a>
+          <a href="workouts.html#strength">Strength</a>
+          <a href="workouts.html#flexibility">Flexibility</a>
+        </div>
+      </div>
+      <a href="nutrition.html">Nutrition</a>
+      <a href="progress.html">Progress</a>
+      <a href="tips.html">Tips</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ── HERO ── -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-text anim-fadeup">
+      <span class="hero-tag">⚡ Your Fitness Dashboard</span>
+      <h1>Track. Train.<br/><em>Transform.</em></h1>
+      <p>Welcome to FitTrack — your personal fitness companion. Log workouts, track nutrition, monitor your progress and crush every goal you set.</p>
+      <a href="workouts.html" class="btn btn-primary anim-bounce">Get Started</a>
+      &nbsp;
+      <a href="progress.html" class="btn btn-ghost">View Progress</a>
+    </div>
+    <div class="hero-visual anim-float">
+      <div class="rings-layout">
+        <div class="ring-stack">
+          <div class="ring" style="--pct:83;--color:#e05c3a;--size:185px;"></div>
+          <div class="ring" style="--pct:78;--color:#1ea87c;--size:135px;"></div>
+          <div class="ring" style="--pct:67;--color:#3a7fd4;--size:85px;"></div>
+        </div>
+        <div class="ring-legend">
+          <div class="ring-item">
+            <span class="ring-dot" style="background:#e05c3a;"></span>
+            <div>
+              <div class="ring-lbl">Move</div>
+              <div class="ring-val">612 <span>kcal</span></div>
+              <div class="ring-pct">83% of goal</div>
+            </div>
+          </div>
+          <div class="ring-item">
+            <span class="ring-dot" style="background:#1ea87c;"></span>
+            <div>
+              <div class="ring-lbl">Exercise</div>
+              <div class="ring-val">47 <span>min</span></div>
+              <div class="ring-pct">78% of goal</div>
+            </div>
+          </div>
+          <div class="ring-item">
+            <span class="ring-dot" style="background:#3a7fd4;"></span>
+            <div>
+              <div class="ring-lbl">Stand</div>
+              <div class="ring-val">8 <span>hrs</span></div>
+              <div class="ring-pct">67% of goal</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ── TODAY'S SUMMARY CARDS ── -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Today's Summary</h2>
+    <p class="section-sub">Friday, April 25, 2026 — keep pushing!</p>
+    <div class="cards-flex">
+      <article class="card delay-1" style="--card-accent:#e05c3a;">
+        <div class="card-icon">🔥</div>
+        <span class="card-label">Calories Burned</span>
+        <span class="card-value">612</span>
+        <span class="card-note">Goal: 700 kcal</span>
+      </article>
+      <article class="card delay-2" style="--card-accent:#1ea87c;">
+        <div class="card-icon">🚶</div>
+        <span class="card-label">Steps Today</span>
+        <span class="card-value">8,342</span>
+        <span class="card-note">Goal: 10,000 steps</span>
+      </article>
+      <article class="card delay-3" style="--card-accent:#3a7fd4;">
+        <div class="card-icon">⏱️</div>
+        <span class="card-label">Active Time</span>
+        <span class="card-value">47 <small>min</small></span>
+        <span class="card-note">Goal: 60 minutes</span>
+      </article>
+      <article class="card delay-4 anim-pulse" style="--card-accent:#7c5ce0;">
+        <div class="card-icon">❤️</div>
+        <span class="card-label">Heart Rate</span>
+        <span class="card-value">72 <small>bpm</small></span>
+        <span class="card-note">Resting average</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ── ABOUT ME ── -->
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-sub">The student behind FitTrack.</p>
+    <div class="about-wrap">
+      <div class="about-photo anim-glow">🧑‍💻</div>
+      <div class="about-info anim-fadeup">
+        <h2>Sangay Rai</h2>
+        <span class="about-course">BSc in Data Science and Data Analytics</span>
+        <ul class="about-details">
+          <li><strong>Student ID:</strong> 07240080</li>
+          <li><strong>College:</strong> Sherubtse College</li>
+          <li><strong>Course:</strong> BSc in Data Science and Data Analytics</li>
+          <li><strong>Hobbies:</strong> Reading books &amp; Playing games</li>
+        </ul>
+        <div class="about-tags">
+          <span class="about-tag accent">📚 Reading Books</span>
+          <span class="about-tag accent">🎮 Playing Games</span>
+          <span class="about-tag">💪 Fitness Enthusiast</span>
+          <span class="about-tag">📊 Data Science</span>
+          <span class="about-tag">🎓 Sherubtse College</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ACCORDION ── -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Quick FAQ</h2>
+    <p class="section-sub">Common questions about FitTrack.</p>
+    <div class="accordion" style="max-width:720px;">
+      <details open>
+        <summary>What is FitTrack?</summary>
+        <div class="accordion-body">
+          FitTrack is a responsive fitness tracking website built as a college assignment.
+          It allows users to <strong>log workouts, track nutrition, monitor weekly progress</strong>
+          and stay motivated with fitness tips — all in one place.
+        </div>
+      </details>
+      <details>
+        <summary>How do I log a workout?</summary>
+        <div class="accordion-body">
+          Navigate to the <strong>Contact</strong> page where you'll find the activity log form.
+          Fill in your activity type, date, duration and calories, then click <em>Save Activity</em>.
+        </div>
+      </details>
+      <details>
+        <summary>Is this website responsive?</summary>
+        <div class="accordion-body">
+          Yes! FitTrack is fully responsive. It uses <strong>CSS media queries</strong> to adapt
+          the layout for desktop, tablet and mobile screens. Try resizing your browser window!
+        </div>
+      </details>
+      <details>
+        <summary>What technologies were used?</summary>
+        <div class="accordion-body">
+          This site uses:
+          <ul>
+            <li>HTML5 semantic elements</li>
+            <li>CSS3 with custom properties</li>
+            <li>Flexbox and CSS Grid for layout</li>
+            <li>CSS Animations (self-learned @keyframes)</li>
+            <li>Minimal Bootstrap for the navbar structure</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand-col">
+        <span class="footer-brand-name">Fit<span>Track</span></span>
+        <p>A responsive fitness tracking website. Built with HTML5, CSS3, Flexbox, Grid and CSS Animations.</p>
+      </div>
+      <div>
+        <h5>Pages</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="workouts.html">Workouts</a></li>
+          <li><a href="nutrition.html">Nutrition</a></li>
+          <li><a href="progress.html">Progress</a></li>
+          <li><a href="tips.html">Tips</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Student</h5>
+        <ul>
+          <li>Sangay Rai</li>
+          <li>ID: 07240080</li>
+          <li>BSc Data Science</li>
+          <li>Sherubtse College</li>
+        </ul>
+      </div>
+      <div>
+        <h5>Built With</h5>
+        <ul>
+          <li>HTML5</li>
+          <li>CSS3 &amp; Variables</li>
+          <li>Flexbox &amp; Grid</li>
+          <li>CSS @keyframes</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 FitTrack — Sangay Rai | 07240080 | Sherubtse College</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

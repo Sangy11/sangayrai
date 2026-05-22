@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitTrack — Workouts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">Fit<span>Track</span></a>
+    <label for="nav-toggle" class="nav-toggle-label">
+      <span></span><span></span><span></span>
+    </label>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <div class="nav-dropdown">
+        <a href="workouts.html" class="active">Workouts ▾</a>
+        <div class="nav-dropdown-menu">
+          <a href="#cardio">Cardio</a>
+          <a href="#strength">Strength</a>
+          <a href="#flexibility">Flexibility</a>
+        </div>
+      </div>
+      <a href="nutrition.html">Nutrition</a>
+      <a href="progress.html">Progress</a>
+      <a href="tips.html">Tips</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page-banner">
+  <h1>💪 Workouts</h1>
+  <p>Browse exercise guides by category — cardio, strength and flexibility.</p>
+</div>
+
+<!-- CARDIO SECTION -->
+<section class="section" id="cardio">
+  <div class="container">
+    <h2 class="section-title">🏃 Cardio Workouts</h2>
+    <p class="section-sub">Boost your heart rate and burn calories with these sessions.</p>
+    <div class="grid-3">
+      <div class="workout-card delay-1">
+        <div class="wcard-top">
+          <span class="wcard-emoji">🏃</span>
+          <span class="wcard-type">Cardio</span>
+        </div>
+        <div class="wcard-body">
+          <h3>Morning Run</h3>
+          <p>A 5 km outdoor run to kick-start your metabolism and boost your mood for the day.</p>
+          <div class="wcard-stats">
+            <span>⏱ 42 min</span>
+            <span>🔥 320 kcal</span>
+            <span>📍 5.2 km</span>
+          </div>
+        </div>
+        <div class="wcard-footer">
+          Monday, Apr 21 <span class="badge badge-done">Done</span>
+        </div>
+      </div>
+      <div class="workout-card delay-2">
+        <div class="wcard-top">
+          <span class="wcard-emoji">🚴</span>
+          <span class="wcard-type">Cardio</span>
+        </div>
+        <div class="wcard-body">
+          <h3>Cycling Session</h3>
+          <p>18 km outdoor ride through hilly terrain — great endurance builder.</p>
+          <div class="wcard-stats">
+            <span>⏱ 68 min</span>
+            <span>🔥 410 kcal</span>
+            <span>📍 18 km</span>
+          </div>
+        </div>
+        <div class="wcard-footer">
+          Wednesday, Apr 23 <span class="badge badge-done">Done</span>
+        </div>
+      </div>
+      <div class="workout-card delay-3">
+        <div class="wcard-top">
+          <span class="wcard-emoji">🏊</span>
+          <span class="wcard-type">Cardio</span>
+        </div>
+        <div class="wcard-body">
+          <h3>Swimming Laps</h3>
+          <p>Full-body low-impact cardio — 30 laps in the pool for endurance and recovery.</p>
+          <div class="wcard-stats">
+            <span>⏱ 50 min</span>
+            <span>🔥 380 kcal</span>
+            <span>📍 Pool</span>
+          </div>
+        </div>
+        <div class="wcard-footer">
+          Planned: Sat <span class="badge badge-planned">Planned</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRENGTH SECTION -->
+<section class="section section-alt" id="strength">
+  <div class="container">
+    <h2 class="section-title">🏋️ Strength Training</h2>
+    <p class="section-sub">Build muscle and improve overall body composition.</p>
+    <div class="grid-3">
+      <div class="workout-card delay-1">
+        <div class="wcard-top">
+          <span class="wcard-emoji">🏋️</span>
+          <span class="wcard-type">Strength</span>
+        </div>
+        <div class="wcard-body">
+          <h3>Full Body Strength</h3>
+          <p>Squats, deadlifts, bench press and rows — 4 sets of each. Focus on form.</p>
+          <div class="wcard-stats">
+            <span>⏱ 55 min</span>
+            <span>🔥 280 kcal</span>
+            <span>🏆 3 PRs</span>
+          </div>
+        </div>
+        <div class="wcard-footer">
+          Tuesday, Apr 22 <span class="badge badge-done">Done</span>
+        </div>
+      </div>
+      <div class="workout-card delay-2">
+        <div class="wcard-top">
+          <span class="wcard-emoji">💪</span>
+          <span class="wcard-type">Strength</span>
+        </div>
+        <div class="wcard-body">
+          <h3>Upper Body Day</h3>
+          <p>Chest press, shoulder press, pull-ups and bicep curls — upper body focus.</p>
+          <div class="wcard-stats">
+            <span>⏱ 48 min</span>
+            <span>🔥 240 kcal</span>
+            <span>💪 Upper</span>
+          </div>
+        </div>
+        <div class="wcard-footer">
+          Thursday <span class="badge badge-rest">Rest</span>
+        </div>
+      </div>
+      <div class="workout-card delay-3">
+        <div class="wcard-top">
+          <span class="wcard-emoji">🦵</span>
+          <span class="wcard-type">Strength</span>
+        </div>
+        <div class="wcard-body">
+          <h3>Leg Day</h3>
+          <p>Squats, lunges, leg press and calf raises. The workout everyone loves to hate.</p>
+          <div class="wcard-stats">
+            <span>⏱ 60 min</span>
+            <span>🔥 350 kcal</span>
+            <span>🦵 Lower</span>
+          </div>
+        </div>
+        <div class="wcard-footer">
+          Next Week <span class="badge badge-planned">Planned</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLEXIBILITY SECTION -->
+<section class="section" id="flexibility">
+  <div class="container">
+    <h2 class="section-title">🧘 Flexibility & Recovery</h2>
+    <p class="section-sub">Stretch, recover and keep your body balanced.</p>
+    <div class="grid-2">
+      <div class="workout-card">
+        <div class="wcard-top">
+          <span class="wcard-emoji">🧘</span>
+          <span class="wcard-type">Flexibility</span>
+        </div>
+        <div class="wcard-body">
+          <h3>Yoga + HIIT</h3>
+          <p>30 minutes of vinyasa yoga followed by a 17-minute HIIT circuit — the perfect combo of calm and intensity.</p>
+          <div class="wcard-stats">
+            <span>⏱ 47 min</span>
+            <span>🔥 612 kcal</span>
+            <span>🧘 Today</span>
+          </div>
+        </div>
+        <div class="wcard-footer">
+          Friday, Apr 25 <span class="badge badge-active">Today</span>
+        </div>
+      </div>
+      <div class="workout-card">
+        <div class="wcard-top">
+          <span class="wcard-emoji">🤸</span>
+          <span class="wcard-type">Recovery</span>
+        </div>
+        <div class="wcard-body">
+          <h3>Active Recovery</h3>
+          <p>Light stretching, foam rolling and a gentle 20-minute walk to help muscles recover between sessions.</p>
+          <div class="wcard-stats">
+            <span>⏱ 30 min</span>
+            <span>🔥 120 kcal</span>
+            <span>💤 Recovery</span>
+          </div>
+        </div>
+        <div class="wcard-footer">
+          Sunday <span class="badge badge-rest">Rest Day</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXERCISE GUIDE ACCORDION -->
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">📖 Exercise Guide</h2>
+    <p class="section-sub">Click any exercise to learn the correct technique.</p>
+    <div class="accordion" style="max-width:760px;">
+      <details>
+        <summary>How to do a proper Squat</summary>
+        <div class="accordion-body">
+          <strong>Setup:</strong> Stand with feet shoulder-width apart, toes slightly turned out.<br/>
+          <strong>Movement:</strong>
+          <ul>
+            <li>Keep your chest up and core tight</li>
+            <li>Push your hips back and bend your knees</li>
+            <li>Lower until thighs are parallel to the floor</li>
+            <li>Drive through your heels to return to standing</li>
+          </ul>
+          <strong>Common mistake:</strong> Letting your knees cave inward — always push them out.
+        </div>
+      </details>
+      <details>
+        <summary>How to run with proper form</summary>
+        <div class="accordion-body">
+          <strong>Posture:</strong> Keep your body slightly forward, shoulders relaxed, arms at 90°.<br/>
+          <strong>Technique:</strong>
+          <ul>
+            <li>Land with your foot beneath your hip — not out in front</li>
+            <li>Keep your cadence around 170–180 steps per minute</li>
+            <li>Breathe in through your nose, out through your mouth</li>
+            <li>Look ahead, not down at your feet</li>
+          </ul>
+        </div>
+      </details>
+      <details>
+        <summary>How to do a Deadlift safely</summary>
+        <div class="accordion-body">
+          <strong>Setup:</strong> Bar over mid-foot, hip-width stance, grip just outside legs.<br/>
+          <strong>Movement:</strong>
+          <ul>
+            <li>Hinge at the hips — keep your back straight and flat</li>
+            <li>Push the floor away as you stand up</li>
+            <li>Lock out hips and knees at the top — don't hyperextend</li>
+            <li>Lower the bar in a controlled manner</li>
+          </ul>
+          <strong>Warning:</strong> Never round your lower back — reduce the weight if you struggle.
+        </div>
+      </details>
+      <details>
+        <summary>Benefits of Yoga for athletes</summary>
+        <div class="accordion-body">
+          Yoga is not just for flexibility — it has major benefits for athletes:
+          <ul>
+            <li>Improves range of motion and joint health</li>
+            <li>Reduces injury risk through better body awareness</li>
+            <li>Speeds up muscle recovery between sessions</li>
+            <li>Builds core strength and balance</li>
+            <li>Reduces stress and improves sleep quality</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand-col">
+        <span class="footer-brand-name">Fit<span>Track</span></span>
+        <p>A responsive fitness tracking website built with HTML5, CSS3, Flexbox, Grid and CSS Animations.</p>
+      </div>
+      <div><h5>Pages</h5><ul><li><a href="index.html">Home</a></li><li><a href="workouts.html">Workouts</a></li><li><a href="nutrition.html">Nutrition</a></li><li><a href="progress.html">Progress</a></li><li><a href="tips.html">Tips</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h5>Student</h5><ul><li>Sangay Rai</li><li>ID: 07240080</li><li>BSc Data Science</li><li>Sherubtse College</li></ul></div>
+      <div><h5>Built With</h5><ul><li>HTML5</li><li>CSS3</li><li>Flexbox &amp; Grid</li><li>CSS @keyframes</li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 FitTrack — Sangay Rai | 07240080 | Sherubtse College</p></div>
+  </div>
+</footer>
+</body>
+</html>

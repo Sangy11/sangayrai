@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitTrack — Nutrition</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">Fit<span>Track</span></a>
+    <label for="nav-toggle" class="nav-toggle-label"><span></span><span></span><span></span></label>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <div class="nav-dropdown"><a href="workouts.html">Workouts ▾</a><div class="nav-dropdown-menu"><a href="workouts.html#cardio">Cardio</a><a href="workouts.html#strength">Strength</a><a href="workouts.html#flexibility">Flexibility</a></div></div>
+      <a href="nutrition.html" class="active">Nutrition</a>
+      <a href="progress.html">Progress</a>
+      <a href="tips.html">Tips</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page-banner">
+  <h1>🥗 Nutrition</h1>
+  <p>Track your macros, water intake and daily calories — fuel your performance.</p>
+</div>
+
+<!-- MACRO TRACKER -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Today's Macros</h2>
+    <p class="section-sub">Friday, April 25, 2026 — macro breakdown.</p>
+    <div class="grid-2">
+      <div class="nutrition-card anim-fadeup">
+        <h4>🍽️ Macro Breakdown</h4>
+        <div class="macro-row">
+          <span class="macro-name">Protein</span>
+          <div class="macro-track"><div class="macro-fill" style="--w:74%;width:74%;background:#e05c3a;"></div></div>
+          <span class="macro-val">148g / 200g</span>
+        </div>
+        <div class="macro-row">
+          <span class="macro-name">Carbs</span>
+          <div class="macro-track"><div class="macro-fill" style="--w:61%;width:61%;background:#3a7fd4;"></div></div>
+          <span class="macro-val">183g / 300g</span>
+        </div>
+        <div class="macro-row">
+          <span class="macro-name">Fat</span>
+          <div class="macro-track"><div class="macro-fill" style="--w:55%;width:55%;background:#7c5ce0;"></div></div>
+          <span class="macro-val">44g / 80g</span>
+        </div>
+        <div class="macro-row">
+          <span class="macro-name">Fibre</span>
+          <div class="macro-track"><div class="macro-fill" style="--w:80%;width:80%;background:#1ea87c;"></div></div>
+          <span class="macro-val">24g / 30g</span>
+        </div>
+      </div>
+      <div class="grid-2" style="gap:1rem;">
+        <div class="nutrition-card anim-fadeup delay-1" style="text-align:center;">
+          <div style="font-size:2.5rem;margin-bottom:0.5rem;">💧</div>
+          <div style="font-family:var(--font-h);font-size:2rem;color:var(--blue);">1.8L</div>
+          <p style="margin-top:0.3rem;">Water intake<br/><small>Goal: 2.5 L</small></p>
+          <div class="macro-track" style="margin-top:0.75rem;"><div class="macro-fill" style="--w:72%;width:72%;background:#3a7fd4;"></div></div>
+        </div>
+        <div class="nutrition-card anim-fadeup delay-2" style="text-align:center;">
+          <div style="font-size:2.5rem;margin-bottom:0.5rem;">🍳</div>
+          <div style="font-family:var(--font-h);font-size:2rem;color:var(--accent);">1,840</div>
+          <p style="margin-top:0.3rem;">Calories in<br/><small>Burned: 612 kcal</small></p>
+          <div class="macro-track" style="margin-top:0.75rem;"><div class="macro-fill" style="--w:66%;width:66%;background:#e05c3a;"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEAL TABLE -->
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">Today's Meals</h2>
+    <p class="section-sub">All meals logged for Friday, April 25.</p>
+    <div class="table-wrap">
+      <table>
+        <colgroup>
+          <col style="width:120px;" />
+          <col />
+          <col style="width:110px;" />
+          <col style="width:100px;" />
+          <col style="width:90px;" />
+          <col style="width:90px;" />
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Meal</th>
+            <th>Food</th>
+            <th>Calories</th>
+            <th>Protein</th>
+            <th>Carbs</th>
+            <th>Fat</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Breakfast</strong></td>
+            <td>Oats with banana &amp; peanut butter</td>
+            <td>480 kcal</td>
+            <td>18g</td>
+            <td>72g</td>
+            <td>14g</td>
+          </tr>
+          <tr>
+            <td><strong>Snack</strong></td>
+            <td>Greek yogurt with honey</td>
+            <td>180 kcal</td>
+            <td>14g</td>
+            <td>22g</td>
+            <td>4g</td>
+          </tr>
+          <tr class="row-highlight">
+            <td><strong>Lunch</strong></td>
+            <td>Grilled chicken rice bowl with vegetables</td>
+            <td>620 kcal</td>
+            <td>52g</td>
+            <td>60g</td>
+            <td>14g</td>
+          </tr>
+          <tr>
+            <td><strong>Snack</strong></td>
+            <td>Protein shake &amp; almonds</td>
+            <td>260 kcal</td>
+            <td>30g</td>
+            <td>12g</td>
+            <td>8g</td>
+          </tr>
+          <tr>
+            <td><strong>Dinner</strong></td>
+            <td>Salmon with sweet potato &amp; broccoli</td>
+            <td>300 kcal</td>
+            <td>34g</td>
+            <td>17g</td>
+            <td>4g</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="2">Total</td>
+            <td>1,840 kcal</td>
+            <td>148g</td>
+            <td>183g</td>
+            <td>44g</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- NUTRITION TIPS ACCORDION -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">🥦 Nutrition Guide</h2>
+    <p class="section-sub">Everything you need to know about eating for fitness.</p>
+    <div class="accordion" style="max-width:760px;">
+      <details open>
+        <summary>What are macronutrients?</summary>
+        <div class="accordion-body">
+          Macronutrients are the three main nutrients your body needs in large amounts:
+          <ul>
+            <li><strong>Protein</strong> — builds and repairs muscle tissue (4 kcal/g)</li>
+            <li><strong>Carbohydrates</strong> — your body's primary energy source (4 kcal/g)</li>
+            <li><strong>Fat</strong> — supports hormones, brain function and vitamin absorption (9 kcal/g)</li>
+          </ul>
+        </div>
+      </details>
+      <details>
+        <summary>How much protein do I need?</summary>
+        <div class="accordion-body">
+          A general guideline for active people is <strong>1.6–2.2g of protein per kg of body weight</strong> per day.
+          For a 70kg person, that is between 112g and 154g daily. Good sources include:
+          <ul>
+            <li>Chicken breast, eggs, fish and lean beef</li>
+            <li>Greek yogurt, cottage cheese and milk</li>
+            <li>Lentils, tofu, tempeh and chickpeas</li>
+          </ul>
+        </div>
+      </details>
+      <details>
+        <summary>Should I count calories?</summary>
+        <div class="accordion-body">
+          Calorie tracking is a useful tool but not essential for everyone. It works well for:
+          <ul>
+            <li>People who want to lose or gain weight with precision</li>
+            <li>Athletes trying to optimise performance nutrition</li>
+            <li>Anyone who finds it helpful to build awareness of portion sizes</li>
+          </ul>
+          <strong>Tip:</strong> Try tracking for 2–3 weeks to get a feel for your intake — then you may not need to do it forever.
+        </div>
+      </details>
+      <details>
+        <summary>Pre-workout and post-workout nutrition</summary>
+        <div class="accordion-body">
+          <strong>Pre-workout (1–2 hrs before):</strong>
+          <ul>
+            <li>Eat carbohydrates for energy — oats, rice, banana</li>
+            <li>Add some protein — eggs, yogurt or a shake</li>
+            <li>Avoid heavy fat or fibre which slows digestion</li>
+          </ul>
+          <strong>Post-workout (within 30–60 min):</strong>
+          <ul>
+            <li>Protein to repair muscle — chicken, shake, eggs</li>
+            <li>Carbs to restore glycogen — rice, sweet potato, fruit</li>
+          </ul>
+        </div>
+      </details>
+      <details>
+        <summary>How important is hydration?</summary>
+        <div class="accordion-body">
+          Very important! Even a <strong>2% drop in body water</strong> can impair physical performance by up to 25%.
+          Aim to drink at least:
+          <ul>
+            <li>2 litres per day as a baseline</li>
+            <li>Add 500ml–1 litre for every hour of exercise</li>
+            <li>More in hot weather or high-intensity sessions</li>
+          </ul>
+          A good way to check: your urine should be pale yellow — dark means you need more water.
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand-col"><span class="footer-brand-name">Fit<span>Track</span></span><p>A responsive fitness tracking website built with HTML5, CSS3, Flexbox, Grid and CSS Animations.</p></div>
+      <div><h5>Pages</h5><ul><li><a href="index.html">Home</a></li><li><a href="workouts.html">Workouts</a></li><li><a href="nutrition.html">Nutrition</a></li><li><a href="progress.html">Progress</a></li><li><a href="tips.html">Tips</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h5>Student</h5><ul><li>Sangay Rai</li><li>ID: 07240080</li><li>BSc Data Science</li><li>Sherubtse College</li></ul></div>
+      <div><h5>Built With</h5><ul><li>HTML5</li><li>CSS3</li><li>Flexbox &amp; Grid</li><li>CSS @keyframes</li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 FitTrack — Sangay Rai | 07240080 | Sherubtse College</p></div>
+  </div>
+</footer>
+</body>
+</html>

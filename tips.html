@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitTrack — Tips & Motivation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">Fit<span>Track</span></a>
+    <label for="nav-toggle" class="nav-toggle-label"><span></span><span></span><span></span></label>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <div class="nav-dropdown">
+        <a href="workouts.html">Workouts ▾</a>
+        <div class="nav-dropdown-menu">
+          <a href="workouts.html#cardio">Cardio</a>
+          <a href="workouts.html#strength">Strength</a>
+          <a href="workouts.html#flexibility">Flexibility</a>
+        </div>
+      </div>
+      <a href="nutrition.html">Nutrition</a>
+      <a href="progress.html">Progress</a>
+      <a href="tips.html" class="active">Tips</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page-banner">
+  <h1>💡 Tips & Motivation</h1>
+  <p>Expert fitness advice, motivational quotes and lifestyle tips to keep you going.</p>
+</div>
+
+<!-- CSS-ONLY SLIDER -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Fitness Tips Slider</h2>
+    <p class="section-sub">Click the dots below to browse through tips — pure CSS, no JavaScript!</p>
+
+    <!-- Radio inputs control the slider (CSS-only technique) -->
+    <input type="radio" name="slide" id="s1" class="slider-radio" checked />
+    <input type="radio" name="slide" id="s2" class="slider-radio" />
+    <input type="radio" name="slide" id="s3" class="slider-radio" />
+    <input type="radio" name="slide" id="s4" class="slider-radio" />
+
+    <div class="slider-wrap">
+      <div class="slider-track">
+        <div class="slide">
+          <div class="slide-icon">💧</div>
+          <h3>Stay Hydrated</h3>
+          <p>Drink at least 2–3 litres of water per day. Proper hydration boosts performance by up to 25% and speeds up muscle recovery after intense sessions.</p>
+          <span class="slide-tag">💧 Nutrition</span>
+        </div>
+        <div class="slide">
+          <div class="slide-icon">😴</div>
+          <h3>Prioritise Sleep</h3>
+          <p>Aim for 7–9 hours of quality sleep each night. Your muscles repair and grow while you sleep — rest is just as important as the workout itself.</p>
+          <span class="slide-tag">😴 Recovery</span>
+        </div>
+        <div class="slide">
+          <div class="slide-icon">⚡</div>
+          <h3>Progressive Overload</h3>
+          <p>Gradually increase weight, reps or intensity over time. This is the single most important principle behind building strength and endurance.</p>
+          <span class="slide-tag">🏋️ Strength</span>
+        </div>
+        <div class="slide">
+          <div class="slide-icon">❤️</div>
+          <h3>Zone 2 Cardio</h3>
+          <p>Spend 80% of your cardio time at low intensity — Zone 2. This builds your aerobic base, burns fat efficiently and protects your joints long-term.</p>
+          <span class="slide-tag">🏃 Cardio</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="slider-dots">
+      <label for="s1"></label>
+      <label for="s2"></label>
+      <label for="s3"></label>
+      <label for="s4"></label>
+    </div>
+  </div>
+</section>
+
+<!-- MOTIVATION QUOTES GRID -->
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">💬 Daily Motivation</h2>
+    <p class="section-sub">Words that keep you moving when motivation fades.</p>
+    <div class="grid-3">
+      <div class="card delay-1" style="--card-accent:#e05c3a;text-align:center;">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">🔥</div>
+        <p style="font-style:italic;font-size:1rem;color:var(--text);margin-bottom:0.5rem;">"The only bad workout is the one that didn't happen."</p>
+        <small style="color:var(--muted);">— Unknown</small>
+      </div>
+      <div class="card delay-2" style="--card-accent:#1ea87c;text-align:center;">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">💪</div>
+        <p style="font-style:italic;font-size:1rem;color:var(--text);margin-bottom:0.5rem;">"Success is the sum of small efforts repeated day in and day out."</p>
+        <small style="color:var(--muted);">— Robert Collier</small>
+      </div>
+      <div class="card delay-3" style="--card-accent:#3a7fd4;text-align:center;">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">🌟</div>
+        <p style="font-style:italic;font-size:1rem;color:var(--text);margin-bottom:0.5rem;">"Your body can stand almost anything. It is your mind you have to convince."</p>
+        <small style="color:var(--muted);">— Unknown</small>
+      </div>
+      <div class="card delay-1" style="--card-accent:#7c5ce0;text-align:center;">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">🎯</div>
+        <p style="font-style:italic;font-size:1rem;color:var(--text);margin-bottom:0.5rem;">"A one-hour workout is 4% of your day. No excuses."</p>
+        <small style="color:var(--muted);">— Unknown</small>
+      </div>
+      <div class="card delay-2" style="--card-accent:#dfa800;text-align:center;">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">🏆</div>
+        <p style="font-style:italic;font-size:1rem;color:var(--text);margin-bottom:0.5rem;">"Champions are made from something deep inside — a desire, a dream, a vision."</p>
+        <small style="color:var(--muted);">— Muhammad Ali</small>
+      </div>
+      <div class="card delay-3" style="--card-accent:#1ea87c;text-align:center;">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">🚀</div>
+        <p style="font-style:italic;font-size:1rem;color:var(--text);margin-bottom:0.5rem;">"Take care of your body. It's the only place you have to live."</p>
+        <small style="color:var(--muted);">— Jim Rohn</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIFESTYLE TIPS ACCORDION -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">🌿 Lifestyle Tips</h2>
+    <p class="section-sub">Small habits that make a big difference over time.</p>
+    <div class="accordion" style="max-width:760px;">
+      <details open>
+        <summary>Morning routine for fitness success</summary>
+        <div class="accordion-body">
+          Starting your morning right sets the tone for the entire day:
+          <ul>
+            <li>Wake up at the same time every day — even weekends</li>
+            <li>Drink a glass of water immediately after waking</li>
+            <li>Do 5–10 minutes of light stretching or mobility work</li>
+            <li>Eat a protein-rich breakfast within 1 hour of waking</li>
+            <li>Avoid checking your phone for the first 30 minutes</li>
+          </ul>
+        </div>
+      </details>
+      <details>
+        <summary>How to stay consistent with fitness</summary>
+        <div class="accordion-body">
+          Consistency is more important than intensity. Here's how to build it:
+          <ul>
+            <li><strong>Schedule workouts</strong> like appointments — put them in your calendar</li>
+            <li><strong>Start small</strong> — even 20 minutes counts and builds the habit</li>
+            <li><strong>Find a workout you enjoy</strong> — you will stick to what you like</li>
+            <li><strong>Track your progress</strong> — seeing improvement keeps you motivated</li>
+            <li><strong>Prepare the night before</strong> — lay out your gym clothes, pack your bag</li>
+          </ul>
+        </div>
+      </details>
+      <details>
+        <summary>Managing stress for better fitness results</summary>
+        <div class="accordion-body">
+          High stress raises cortisol, which can <strong>slow fat loss and muscle growth</strong>. Manage it with:
+          <ul>
+            <li>10 minutes of deep breathing or meditation daily</li>
+            <li>Regular nature walks — even 20 minutes lowers cortisol significantly</li>
+            <li>Journaling — write down 3 things you are grateful for each evening</li>
+            <li>Limit caffeine after 2 PM — it disrupts sleep and raises stress hormones</li>
+            <li>Social connection — spend time with people who energise you</li>
+          </ul>
+        </div>
+      </details>
+      <details>
+        <summary>How to recover properly after a tough workout</summary>
+        <div class="accordion-body">
+          Recovery is where the gains actually happen. Prioritise:
+          <ul>
+            <li><strong>Protein</strong> within 30–60 minutes post-workout to repair muscle</li>
+            <li><strong>Cold shower or ice bath</strong> to reduce inflammation</li>
+            <li><strong>Foam rolling</strong> — spend 5–10 minutes on tight muscle groups</li>
+            <li><strong>Sleep</strong> — aim for 7–9 hours; this is when growth hormone is released</li>
+            <li><strong>Active recovery</strong> — a gentle walk the day after a hard session beats full rest</li>
+          </ul>
+        </div>
+      </details>
+      <details>
+        <summary>Beginner tips to get started today</summary>
+        <div class="accordion-body">
+          If you are just starting out, keep it simple:
+          <ul>
+            <li>Start with 3 workouts per week — not 6</li>
+            <li>Focus on the basics: walk more, eat more protein, sleep more</li>
+            <li>Don't compare yourself to others — compare to who you were last week</li>
+            <li>Progress, not perfection — a 60% effort session is infinitely better than none</li>
+            <li>Give it at least 8 weeks before judging your results</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- SELF-LEARNED CSS ANIMATION DEMO -->
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">✨ Self-Learned: CSS Animations</h2>
+    <p class="section-sub">Demonstrating <code style="background:var(--surface2);padding:0.2rem 0.5rem;border-radius:4px;color:var(--accent);">@keyframes</code> animations used across this website — learned independently.</p>
+    <div class="grid-4">
+      <div class="card" style="--card-accent:#e05c3a;text-align:center;">
+        <div class="card-icon anim-pulse" style="font-size:2.5rem;">❤️</div>
+        <span class="card-label">Pulse</span>
+        <code style="font-size:0.75rem;color:var(--muted);">animation: pulse</code>
+        <p style="font-size:0.8rem;margin-top:0.4rem;">Used on heart rate card</p>
+      </div>
+      <div class="card" style="--card-accent:#1ea87c;text-align:center;">
+        <div class="card-icon anim-float" style="font-size:2.5rem;">🏃</div>
+        <span class="card-label">Float</span>
+        <code style="font-size:0.75rem;color:var(--muted);">animation: float</code>
+        <p style="font-size:0.8rem;margin-top:0.4rem;">Used on hero visual</p>
+      </div>
+      <div class="card" style="--card-accent:#3a7fd4;text-align:center;">
+        <div class="card-icon anim-fadeup" style="font-size:2.5rem;">⬆️</div>
+        <span class="card-label">Fade Up</span>
+        <code style="font-size:0.75rem;color:var(--muted);">animation: fadeUp</code>
+        <p style="font-size:0.8rem;margin-top:0.4rem;">Used on page load</p>
+      </div>
+      <div class="card" style="--card-accent:#7c5ce0;text-align:center;">
+        <div class="card-icon anim-glow" style="font-size:2.5rem;display:inline-block;border-radius:50%;padding:0.3rem;">🔥</div>
+        <span class="card-label">Glow</span>
+        <code style="font-size:0.75rem;color:var(--muted);">animation: glow</code>
+        <p style="font-size:0.8rem;margin-top:0.4rem;">Used on about photo</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand-col"><span class="footer-brand-name">Fit<span>Track</span></span><p>A responsive fitness tracking website built with HTML5, CSS3, Flexbox, Grid and CSS Animations.</p></div>
+      <div><h5>Pages</h5><ul><li><a href="index.html">Home</a></li><li><a href="workouts.html">Workouts</a></li><li><a href="nutrition.html">Nutrition</a></li><li><a href="progress.html">Progress</a></li><li><a href="tips.html">Tips</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h5>Student</h5><ul><li>Sangay Rai</li><li>ID: 07240080</li><li>BSc Data Science</li><li>Sherubtse College</li></ul></div>
+      <div><h5>Built With</h5><ul><li>HTML5</li><li>CSS3</li><li>Flexbox &amp; Grid</li><li>CSS @keyframes</li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 FitTrack — Sangay Rai | 07240080 | Sherubtse College</p></div>
+  </div>
+</footer>
+</body>
+</html>
